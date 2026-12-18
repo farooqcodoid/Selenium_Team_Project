@@ -1,0 +1,2859 @@
+[1797241877.547][INFO]: Starting ChromeDriver 159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443}) on port 57815
+[1797241877.548][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1797241877.587][INFO]: ChromeDriver was started successfully on port 57815
+[1797241877.642][INFO]: [6dbaba9c8829b5c9c670626296c40895] COMMAND InitSession {
+   "capabilities": {
+      "alwaysMatch": {
+         "browserName": "chrome",
+         "browserVersion": null,
+         "goog:chromeOptions": {
+            "args": [ "--headless=new", "--window-size=1920,1080" ],
+            "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "pageLoadStrategy": "normal"
+      },
+      "firstMatch": [ {
+      } ]
+   }
+}
+[1797241877.650][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1797241877.654][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1797241877.660][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1797241877.660][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1797241877.663][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging=stderr --headless=new --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\umarf\AppData\Local\Temp\scoped_dir19740_570799384" --window-size=1920,1080 data:,
+[26900:26824:1214/152120.614:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+
+DevTools listening on ws://127.0.0.1:57831/devtools/browser/59f0b403-882d-4328-af8a-6976b9750eed
+[1797241881.312][DEBUG]: DevTools HTTP Request: http://localhost:57831/json/version
+[1797241881.539][DEBUG]: DevTools HTTP Response: {
+   "Browser": "Chrome/159.0.8154.58",
+   "File-Path-Style": "windows",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "V8-Version": "15.9.128.52",
+   "WebKit-Version": "537.36 (@dddaafb376caed960222ec039fe068737c3bb2db)",
+   "webSocketDebuggerUrl": "ws://localhost:57831/devtools/browser/59f0b403-882d-4328-af8a-6976b9750eed"
+}
+
+[1797241881.540][DEBUG]: DevTools HTTP Request: http://localhost:57831/json/list
+[1797241881.602][DEBUG]: DevTools HTTP Response: [ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:57831/devtools/page/29107769429928C1156048AA0C90E4AE",
+   "id": "29107769429928C1156048AA0C90E4AE",
+   "title": "",
+   "type": "page",
+   "url": "data:,",
+   "webSocketDebuggerUrl": "ws://localhost:57831/devtools/page/29107769429928C1156048AA0C90E4AE"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:57831/devtools/page/9E34F16647980DBE6391342F32675DDC",
+   "id": "9E34F16647980DBE6391342F32675DDC",
+   "title": "",
+   "type": "browser_ui",
+   "url": "chrome://omnibox-popup.top-chrome/",
+   "webSocketDebuggerUrl": "ws://localhost:57831/devtools/page/9E34F16647980DBE6391342F32675DDC"
+} ]
+
+[1797241881.693][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1797241881.905][DEBUG]: DevTools WebSocket Command: Target.getTargets (id=1) (session_id=) browser {
+   "filter": [ {
+      "exclude": true,
+      "type": "browser"
+   }, {
+      "exclude": true,
+      "type": "page"
+   }, {
+      "exclude": false
+   } ]
+}
+[1797241881.965][DEBUG]: DevTools WebSocket Response: Target.getTargets (id=1) (session_id=) browser {
+   "targetInfos": [ {
+      "attached": false,
+      "browserContextId": "14F1C5ECCE3C278D910C1A41CAD35701",
+      "canAccessOpener": false,
+      "targetId": "9E34F16647980DBE6391342F32675DDC",
+      "title": "",
+      "type": "browser_ui",
+      "url": "chrome://omnibox-popup.top-chrome/"
+   }, {
+      "attached": false,
+      "browserContextId": "14F1C5ECCE3C278D910C1A41CAD35701",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "FE5549492871469419439E401CA30E59",
+      "title": "data:,",
+      "type": "tab",
+      "url": "data:,"
+   } ]
+}
+[1797241881.965][DEBUG]: DevTools WebSocket Command: Target.attachToTarget (id=2) (session_id=) browser {
+   "flatten": true,
+   "targetId": "FE5549492871469419439E401CA30E59"
+}
+[1797241882.015][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=) browser {
+   "sessionId": "7C8667E17BD58CAD49AC9DC3D13AE3F6",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "14F1C5ECCE3C278D910C1A41CAD35701",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "FE5549492871469419439E401CA30E59",
+      "title": "data:,",
+      "type": "tab",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797241882.015][DEBUG]: DevTools WebSocket Response: Target.attachToTarget (id=2) (session_id=) browser {
+   "sessionId": "7C8667E17BD58CAD49AC9DC3D13AE3F6"
+}
+[1797241882.015][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=3) (session_id=7C8667E17BD58CAD49AC9DC3D13AE3F6) FE5549492871469419439E401CA30E59 {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797241882.120][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=7C8667E17BD58CAD49AC9DC3D13AE3F6) FE5549492871469419439E401CA30E59 {
+   "sessionId": "5C268ECEBFDAA611C940D627EF476909",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "14F1C5ECCE3C278D910C1A41CAD35701",
+      "canAccessOpener": false,
+      "targetId": "29107769429928C1156048AA0C90E4AE",
+      "title": "data:,",
+      "type": "page",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797241882.121][DEBUG]: DevTools WebSocket Command: Page.enable (id=4) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.151][DEBUG]: DevTools WebSocket Command: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "source": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797241882.151][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=6) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797241882.151][DEBUG]: DevTools WebSocket Command: Log.enable (id=7) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.151][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=8) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797241882.152][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=3) (session_id=7C8667E17BD58CAD49AC9DC3D13AE3F6) FE5549492871469419439E401CA30E59 {
+}
+[1797241882.183][DEBUG]: DevTools WebSocket Response: Page.enable (id=4) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.184][DEBUG]: DevTools WebSocket Response: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "identifier": "1"
+}
+[1797241882.184][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=6) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "type": "undefined"
+   }
+}
+[1797241882.184][DEBUG]: DevTools WebSocket Response: Log.enable (id=7) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.184][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=8) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.184][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=9) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.223][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "context": {
+      "auxData": {
+         "frameId": "29107769429928C1156048AA0C90E4AE",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "://",
+      "uniqueId": "-1842858268175302919.7457583505262667417"
+   }
+}
+[1797241882.224][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=9) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.224][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=10) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.244][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=10) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.246][INFO]: [6dbaba9c8829b5c9c670626296c40895] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "159.0.8154.58",
+      "chrome": {
+         "chromedriverVersion": "159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443})",
+         "userDataDir": "C:\\Users\\umarf\\AppData\\Local\\Temp\\scoped_dir19740_570799384"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:57831"
+      },
+      "goog:processID": 26900,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "webauthn:extension:cmtgKey": true,
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "~~~": "..."
+   },
+   "sessionId": "6dbaba9c8829b5c9c670626296c40895"
+}
+[1797241882.280][INFO]: [6dbaba9c8829b5c9c670626296c40895] COMMAND Navigate {
+   "url": "https://books.toscrape.com/"
+}
+[1797241882.280][INFO]: Waiting for pending navigations...
+[1797241882.280][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=11) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241882.305][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=11) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241882.305][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=12) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "document",
+   "objectGroup": "1bcbc596-e889-458c-9d86-4a8d6036f093"
+}
+[1797241882.353][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=12) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "className": "HTMLDocument",
+      "description": "#document",
+      "objectId": "8657046819701616190.1.1",
+      "subtype": "node",
+      "type": "object"
+   }
+}
+[1797241882.353][DEBUG]: DevTools WebSocket Command: DOM.describeNode (id=13) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "objectId": "8657046819701616190.1.1"
+}
+[1797241882.378][DEBUG]: DevTools WebSocket Response: DOM.describeNode (id=13) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "node": {
+      "backendNodeId": 1,
+      "baseURL": "data:,",
+      "childNodeCount": 1,
+      "compatibilityMode": "NoQuirksMode",
+      "documentURL": "data:,",
+      "localName": "",
+      "nodeId": 0,
+      "nodeName": "#document",
+      "nodeType": 9,
+      "nodeValue": "",
+      "xmlVersion": ""
+   }
+}
+[1797241882.379][DEBUG]: DevTools WebSocket Command: Runtime.releaseObjectGroup (id=14) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "objectGroup": "1bcbc596-e889-458c-9d86-4a8d6036f093"
+}
+[1797241882.386][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=15) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "-1842858268175302919.7457583505262667417"
+}
+[1797241882.399][DEBUG]: DevTools WebSocket Response: Runtime.releaseObjectGroup (id=14) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241882.402][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=15) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797241882.402][INFO]: Done waiting for pending navigations. Status: ok
+[1797241882.403][DEBUG]: DevTools WebSocket Command: Page.navigate (id=16) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "url": "https://books.toscrape.com/"
+}
+[1797241882.484][DEBUG]: DevTools WebSocket Event: Page.frameStartedNavigating (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameId": "29107769429928C1156048AA0C90E4AE",
+   "loaderId": "E62DDA1BCB89D130F4174D9F70387CA9",
+   "navigationType": "differentDocument",
+   "url": "https://books.toscrape.com/"
+}
+[1797241882.485][DEBUG]: DevTools WebSocket Event: Page.frameStartedLoading (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameId": "29107769429928C1156048AA0C90E4AE"
+}
+[1797241883.896][DEBUG]: DevTools WebSocket Response: Page.navigate (id=16) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameId": "29107769429928C1156048AA0C90E4AE",
+   "isDownload": false,
+   "loaderId": "E62DDA1BCB89D130F4174D9F70387CA9"
+}
+[1797241883.896][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241883.896][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241883.897][DEBUG]: DevTools WebSocket Event: Page.frameNavigated (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frame": {
+      "adFrameStatus": {
+         "adFrameType": "none"
+      },
+      "crossOriginIsolatedContextType": "NotIsolated",
+      "domainAndRegistry": "toscrape.com",
+      "gatedAPIFeatures": [  ],
+      "id": "29107769429928C1156048AA0C90E4AE",
+      "loaderId": "E62DDA1BCB89D130F4174D9F70387CA9",
+      "mimeType": "text/html",
+      "secureContextType": "Secure",
+      "securityOrigin": "https://books.toscrape.com",
+      "securityOriginDetails": {
+         "isLocalhost": false
+      },
+      "url": "https://books.toscrape.com/"
+   },
+   "type": "Navigation"
+}
+[1797241883.897][INFO]: Waiting for pending navigations...
+[1797241883.897][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=17) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241883.900][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "context": {
+      "auxData": {
+         "frameId": "29107769429928C1156048AA0C90E4AE",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "https://books.toscrape.com",
+      "uniqueId": "6406917489433999565.731358621238000743"
+   }
+}
+[1797241883.937][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=17) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[26900:26824:1214/152124.019:INFO:CONSOLE:0] "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has been blocked; the content must be served over HTTPS.", source: https://books.toscrape.com/ (0)
+[1797241884.026][DEBUG]: DevTools WebSocket Event: Log.entryAdded (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "entry": {
+      "level": "error",
+      "source": "security",
+      "text": "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has ...",
+      "timestamp": 1.797241884018727e+12,
+      "url": "https://books.toscrape.com/"
+   }
+}
+[1797241884.027][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=18) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241884.037][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=18) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241884.543][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=19) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241884.597][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=19) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.098][DEBUG]: DevTools WebSocket Event: Page.domContentEventFired (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "timestamp": 361749.440186
+}
+[1797241885.098][DEBUG]: DevTools WebSocket Event: Page.loadEventFired (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "timestamp": 361749.442791
+}
+[1797241885.098][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=20) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "6406917489433999565.731358621238000743"
+}
+[1797241885.103][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameId": "29107769429928C1156048AA0C90E4AE"
+}
+[1797241885.143][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=20) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797241885.144][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=21) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241885.162][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=21) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.162][INFO]: Done waiting for pending navigations. Status: ok
+[1797241885.162][INFO]: [6dbaba9c8829b5c9c670626296c40895] RESPONSE Navigate
+[1797241885.168][INFO]: [6dbaba9c8829b5c9c670626296c40895] COMMAND GetTitle {
+}
+[1797241885.168][INFO]: Waiting for pending navigations...
+[1797241885.168][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=22) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241885.219][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=22) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.219][INFO]: Done waiting for pending navigations. Status: ok
+[1797241885.220][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=23) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241885.230][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=23) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "29107769429928C1156048AA0C90E4AE",
+         "loaderId": "E62DDA1BCB89D130F4174D9F70387CA9",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797241885.231][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=24) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241885.251][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=24) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "29107769429928C1156048AA0C90E4AE",
+         "loaderId": "E62DDA1BCB89D130F4174D9F70387CA9",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797241885.252][DEBUG]: DevTools WebSocket Command: Runtime.callFunctionOn (id=25) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "arguments": [  ],
+   "awaitPromise": true,
+   "functionDeclaration": "function(){ return (function() { // Copyright 2012 The Chromium Authors\n// Use of this source code is governed by a BSD-style license that can be\n// found in the LICENSE file.\n\n/**\n * Enum for WebD...",
+   "serializationOptions": {
+      "serialization": "deep"
+   },
+   "uniqueContextId": "6406917489433999565.731358621238000743"
+}
+[1797241885.271][DEBUG]: DevTools WebSocket Response: Runtime.callFunctionOn (id=25) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "className": "Array",
+      "deepSerializedValue": {
+         "type": "array",
+         "value": [ {
+            "type": "string",
+            "value": "{\"status\":0,\"value\":\"All products | Books to Scrape - Sandbox\"}"
+         } ]
+      },
+      "description": "Array(1)",
+      "objectId": "4374629085532495744.1.1",
+      "subtype": "array",
+      "type": "object"
+   }
+}
+[1797241885.271][INFO]: Waiting for pending navigations...
+[1797241885.271][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=26) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241885.298][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=26) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.298][INFO]: Done waiting for pending navigations. Status: ok
+[1797241885.298][INFO]: [6dbaba9c8829b5c9c670626296c40895] RESPONSE GetTitle "All products | Books to Scrape - Sandbox"
+[1797241885.312][INFO]: [6dbaba9c8829b5c9c670626296c40895] COMMAND Screenshot {
+}
+[1797241885.312][INFO]: Waiting for pending navigations...
+[1797241885.312][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=27) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241885.347][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=27) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.347][INFO]: Done waiting for pending navigations. Status: ok
+[1797241885.348][DEBUG]: DevTools WebSocket Command: Target.activateTarget (id=28) (session_id=) browser {
+   "targetId": "29107769429928C1156048AA0C90E4AE"
+}
+[1797241885.394][DEBUG]: DevTools WebSocket Response: Target.activateTarget (id=28) (session_id=) browser {
+}
+[1797241885.395][DEBUG]: DevTools WebSocket Command: Page.captureScreenshot (id=29) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+}
+[1797241885.592][DEBUG]: DevTools WebSocket Response: Page.captureScreenshot (id=29) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "data": "iVBORw0KGgoAAAANSUhEUgAAB24AAAOgCAIAAAB6CMF2AAAQAElEQVR4nOzdC0BU9533/98MiAhyR0EYJYiRqGjUappixEeaVE2X2NRqTKq9pFlbeJrqk5jmnzbNbrPtummMT2z64CabtptoEosxrbIbNWlwRaUmGmMUtBiBiAOCcr85chn+53fOmWEGZphBhQC+X..."
+}
+[1797241885.592][INFO]: Waiting for pending navigations...
+[1797241885.593][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=30) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "expression": "1"
+}
+[1797241885.599][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=30) (session_id=5C268ECEBFDAA611C940D627EF476909) 29107769429928C1156048AA0C90E4AE {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797241885.599][INFO]: Done waiting for pending navigations. Status: ok
+[1797241885.599][INFO]: [6dbaba9c8829b5c9c670626296c40895] RESPONSE Screenshot "iVBORw0KGgoAAAANSUhEUgAAB24AAAOgCAIAAAB6CMF2AAAQAElEQVR4nOzdC0BU9533/98MiAhyR0EYJYiRqGjUappixEeaVE2X2NRqTKq9pFlbeJrqk5jmnzbNbrPtummMT2z64CabtptoEosxrbIbNWlwRaUmGmMUtBiBiAOCcr85chn+53fOmWEGZphBhQC+X..."
+[1797241885.625][INFO]: [6dbaba9c8829b5c9c670626296c40895] COMMAND Quit {
+}
+[1797241887.914][INFO]: [6dbaba9c8829b5c9c670626296c40895] RESPONSE Quit
+[1797241887.914][DEBUG]: Log type 'driver' lost 0 entries on destruction
+[1797241887.914][DEBUG]: Log type 'browser' lost 1 entries on destruction
+Starting ChromeDriver 159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443}) on port 55433
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 55433.
+[1797242083.664][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND InitSession {
+   "capabilities": {
+      "alwaysMatch": {
+         "browserName": "chrome",
+         "browserVersion": null,
+         "goog:chromeOptions": {
+            "args": [ "--headless=new", "--window-size=1920,1080" ],
+            "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "pageLoadStrategy": "normal"
+      },
+      "firstMatch": [ {
+      } ]
+   }
+}
+[1797242083.666][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1797242083.675][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1797242083.680][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1797242083.680][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1797242083.682][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging=stderr --headless=new --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\umarf\AppData\Local\Temp\scoped_dir20364_64566213" --window-size=1920,1080 data:,
+[7576:29336:1214/152446.305:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+
+DevTools listening on ws://127.0.0.1:55441/devtools/browser/90e8a9cd-7800-46e6-b7a9-75df6305d0d1
+[1797242086.930][DEBUG]: DevTools HTTP Request: http://localhost:55441/json/version
+[1797242087.205][DEBUG]: DevTools HTTP Response: {
+   "Browser": "Chrome/159.0.8154.58",
+   "File-Path-Style": "windows",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "V8-Version": "15.9.128.52",
+   "WebKit-Version": "537.36 (@dddaafb376caed960222ec039fe068737c3bb2db)",
+   "webSocketDebuggerUrl": "ws://localhost:55441/devtools/browser/90e8a9cd-7800-46e6-b7a9-75df6305d0d1"
+}
+
+[1797242087.207][DEBUG]: DevTools HTTP Request: http://localhost:55441/json/list
+[1797242087.254][DEBUG]: DevTools HTTP Response: [ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:55441/devtools/page/E8350741D2D2B8C0D28533394C0C038E",
+   "id": "E8350741D2D2B8C0D28533394C0C038E",
+   "title": "",
+   "type": "page",
+   "url": "data:,",
+   "webSocketDebuggerUrl": "ws://localhost:55441/devtools/page/E8350741D2D2B8C0D28533394C0C038E"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:55441/devtools/page/4E941430C5D3E97A96A7AF80919CA0BD",
+   "id": "4E941430C5D3E97A96A7AF80919CA0BD",
+   "title": "",
+   "type": "browser_ui",
+   "url": "chrome://omnibox-popup.top-chrome/",
+   "webSocketDebuggerUrl": "ws://localhost:55441/devtools/page/4E941430C5D3E97A96A7AF80919CA0BD"
+} ]
+
+[1797242087.303][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1797242087.323][DEBUG]: DevTools WebSocket Command: Target.getTargets (id=1) (session_id=) browser {
+   "filter": [ {
+      "exclude": true,
+      "type": "browser"
+   }, {
+      "exclude": true,
+      "type": "page"
+   }, {
+      "exclude": false
+   } ]
+}
+[1797242087.373][DEBUG]: DevTools WebSocket Response: Target.getTargets (id=1) (session_id=) browser {
+   "targetInfos": [ {
+      "attached": false,
+      "browserContextId": "3664F6D27C1B6B5E792EC18FDE817FBA",
+      "canAccessOpener": false,
+      "targetId": "4E941430C5D3E97A96A7AF80919CA0BD",
+      "title": "",
+      "type": "browser_ui",
+      "url": "chrome://omnibox-popup.top-chrome/"
+   }, {
+      "attached": false,
+      "browserContextId": "3664F6D27C1B6B5E792EC18FDE817FBA",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "3B6E4B866A14EC6070A603932369500A",
+      "title": "",
+      "type": "tab",
+      "url": "data:,"
+   } ]
+}
+[1797242087.373][DEBUG]: DevTools WebSocket Command: Target.attachToTarget (id=2) (session_id=) browser {
+   "flatten": true,
+   "targetId": "3B6E4B866A14EC6070A603932369500A"
+}
+[1797242087.439][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=) browser {
+   "sessionId": "02DB4A477C941FDB1CA694CB69B28C7A",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "3664F6D27C1B6B5E792EC18FDE817FBA",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "3B6E4B866A14EC6070A603932369500A",
+      "title": "data:,",
+      "type": "tab",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242087.439][DEBUG]: DevTools WebSocket Response: Target.attachToTarget (id=2) (session_id=) browser {
+   "sessionId": "02DB4A477C941FDB1CA694CB69B28C7A"
+}
+[1797242087.440][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=3) (session_id=02DB4A477C941FDB1CA694CB69B28C7A) 3B6E4B866A14EC6070A603932369500A {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242087.479][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=02DB4A477C941FDB1CA694CB69B28C7A) 3B6E4B866A14EC6070A603932369500A {
+   "sessionId": "33494CB909937318CEAD599C0354BD06",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "3664F6D27C1B6B5E792EC18FDE817FBA",
+      "canAccessOpener": false,
+      "targetId": "E8350741D2D2B8C0D28533394C0C038E",
+      "title": "data:,",
+      "type": "page",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242087.480][DEBUG]: DevTools WebSocket Command: Page.enable (id=4) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.480][DEBUG]: DevTools WebSocket Command: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "source": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242087.501][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=6) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242087.502][DEBUG]: DevTools WebSocket Command: Log.enable (id=7) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.513][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=8) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242087.515][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=3) (session_id=02DB4A477C941FDB1CA694CB69B28C7A) 3B6E4B866A14EC6070A603932369500A {
+}
+[1797242087.515][DEBUG]: DevTools WebSocket Response: Page.enable (id=4) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.515][DEBUG]: DevTools WebSocket Response: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "identifier": "1"
+}
+[1797242087.552][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=6) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "type": "undefined"
+   }
+}
+[1797242087.552][DEBUG]: DevTools WebSocket Response: Log.enable (id=7) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.552][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=8) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.552][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=9) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.578][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "context": {
+      "auxData": {
+         "frameId": "E8350741D2D2B8C0D28533394C0C038E",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "://",
+      "uniqueId": "3903663625264354944.423170430593735014"
+   }
+}
+[1797242087.578][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=9) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.578][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=10) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.596][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=10) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.604][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "159.0.8154.58",
+      "chrome": {
+         "chromedriverVersion": "159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443})",
+         "userDataDir": "C:\\Users\\umarf\\AppData\\Local\\Temp\\scoped_dir20364_64566213"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:55441"
+      },
+      "goog:processID": 7576,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "webauthn:extension:cmtgKey": true,
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "~~~": "..."
+   },
+   "sessionId": "719c08db98751afb9637593385e71c4c"
+}
+[1797242087.632][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND Navigate {
+   "url": "https://the-internet.herokuapp.com/"
+}
+[1797242087.633][INFO]: Waiting for pending navigations...
+[1797242087.633][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=11) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242087.690][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=11) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242087.691][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=12) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "document",
+   "objectGroup": "b05488aa-9cc8-42b3-b53d-8a3fedee3ff9"
+}
+[1797242087.715][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=12) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "className": "HTMLDocument",
+      "description": "#document",
+      "objectId": "-6828292648358641841.1.1",
+      "subtype": "node",
+      "type": "object"
+   }
+}
+[1797242087.715][DEBUG]: DevTools WebSocket Command: DOM.describeNode (id=13) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "objectId": "-6828292648358641841.1.1"
+}
+[1797242087.757][DEBUG]: DevTools WebSocket Response: DOM.describeNode (id=13) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "node": {
+      "backendNodeId": 1,
+      "baseURL": "data:,",
+      "childNodeCount": 1,
+      "compatibilityMode": "NoQuirksMode",
+      "documentURL": "data:,",
+      "localName": "",
+      "nodeId": 0,
+      "nodeName": "#document",
+      "nodeType": 9,
+      "nodeValue": "",
+      "xmlVersion": ""
+   }
+}
+[1797242087.757][DEBUG]: DevTools WebSocket Command: Runtime.releaseObjectGroup (id=14) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "objectGroup": "b05488aa-9cc8-42b3-b53d-8a3fedee3ff9"
+}
+[1797242087.758][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=15) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "3903663625264354944.423170430593735014"
+}
+[1797242087.803][DEBUG]: DevTools WebSocket Response: Runtime.releaseObjectGroup (id=14) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242087.803][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=15) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797242087.803][INFO]: Done waiting for pending navigations. Status: ok
+[1797242087.803][DEBUG]: DevTools WebSocket Command: Page.navigate (id=16) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "url": "https://the-internet.herokuapp.com/"
+}
+[1797242087.874][DEBUG]: DevTools WebSocket Event: Page.frameStartedNavigating (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameId": "E8350741D2D2B8C0D28533394C0C038E",
+   "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+   "navigationType": "differentDocument",
+   "url": "https://the-internet.herokuapp.com/"
+}
+[1797242087.883][DEBUG]: DevTools WebSocket Event: Page.frameStartedLoading (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameId": "E8350741D2D2B8C0D28533394C0C038E"
+}
+[1797242090.815][DEBUG]: DevTools WebSocket Response: Page.navigate (id=16) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameId": "E8350741D2D2B8C0D28533394C0C038E",
+   "isDownload": false,
+   "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236"
+}
+[1797242090.815][INFO]: Waiting for pending navigations...
+[1797242090.815][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=17) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242090.821][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242090.824][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242090.824][DEBUG]: DevTools WebSocket Event: Page.frameNavigated (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frame": {
+      "adFrameStatus": {
+         "adFrameType": "none"
+      },
+      "crossOriginIsolatedContextType": "NotIsolated",
+      "domainAndRegistry": "the-internet.herokuapp.com",
+      "gatedAPIFeatures": [  ],
+      "id": "E8350741D2D2B8C0D28533394C0C038E",
+      "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+      "mimeType": "text/html",
+      "secureContextType": "Secure",
+      "securityOrigin": "https://the-internet.herokuapp.com",
+      "securityOriginDetails": {
+         "isLocalhost": false
+      },
+      "url": "https://the-internet.herokuapp.com/"
+   },
+   "type": "Navigation"
+}
+[1797242090.842][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "context": {
+      "auxData": {
+         "frameId": "E8350741D2D2B8C0D28533394C0C038E",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "https://the-internet.herokuapp.com",
+      "uniqueId": "-7198413399802260273.-8323475773360267834"
+   }
+}
+[1797242090.847][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=17) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242091.369][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=18) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242091.371][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=18) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242091.883][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=19) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242091.884][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=19) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242092.399][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=20) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242092.400][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=20) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242092.902][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=21) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242092.903][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=21) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242093.419][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=22) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242093.419][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=22) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242093.923][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=23) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242093.924][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=23) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242094.437][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=24) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242094.438][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=24) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242094.939][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=25) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242094.940][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=25) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242095.442][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=26) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242095.443][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=26) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242095.946][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=27) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242095.947][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=27) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242096.447][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=28) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242096.448][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=28) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242096.949][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=29) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242096.950][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=29) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242097.450][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=30) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242097.451][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=30) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242097.952][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=31) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242097.953][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=31) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242098.454][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=32) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242098.455][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=32) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242098.956][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=33) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242098.957][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=33) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242099.470][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=34) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242099.471][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=34) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242099.974][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=35) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242099.974][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=35) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242100.488][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=36) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242100.488][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=36) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242101.002][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=37) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242101.003][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=37) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242101.503][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=38) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242101.504][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=38) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242102.006][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=39) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242102.010][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=39) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242102.381][DEBUG]: DevTools WebSocket Event: Log.entryAdded (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "entry": {
+      "level": "error",
+      "networkRequestId": "24192.12",
+      "source": "network",
+      "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "timestamp": 1.797242102379707e+12,
+      "url": "https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=https%3A%2F%2Fthe-internet.herokuapp.com%2F&u=oeu1797242101204r0.20742479774076683&wxhr=true&t=1797242101209&f=298349752..."
+   }
+}
+[1797242102.381][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=40) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242102.382][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=40) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242102.894][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=41) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242102.895][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=41) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242103.408][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=42) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242103.409][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=42) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242103.913][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=43) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242103.914][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=43) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242104.415][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=44) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242104.416][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=44) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242104.921][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=45) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242104.922][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=45) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242105.425][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=46) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242105.426][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=46) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242105.927][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=47) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242105.927][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=47) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242106.432][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=48) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242106.433][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=48) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242106.937][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=49) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242106.938][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=49) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242107.441][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=50) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242107.442][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=50) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242107.957][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=51) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242107.958][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=51) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242108.460][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=52) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242108.461][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=52) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242108.968][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=53) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242108.969][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=53) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242109.469][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=54) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242109.470][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=54) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242109.985][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=55) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242109.986][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=55) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242110.499][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=56) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242110.500][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=56) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242111.004][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=57) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242111.005][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=57) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242111.518][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=58) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242111.548][DEBUG]: DevTools WebSocket Event: Page.domContentEventFired (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "timestamp": 361975.935004
+}
+[1797242111.548][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=58) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.054][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=59) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.055][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=59) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.568][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=60) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.569][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=60) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.584][DEBUG]: DevTools WebSocket Event: Page.loadEventFired (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "timestamp": 361976.975145
+}
+[1797242112.585][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=61) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "-7198413399802260273.-8323475773360267834"
+}
+[1797242112.586][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameId": "E8350741D2D2B8C0D28533394C0C038E"
+}
+[1797242112.588][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=61) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797242112.588][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=62) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.589][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=62) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.589][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.589][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE Navigate
+[1797242112.591][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND GetTitle {
+}
+[1797242112.592][INFO]: Waiting for pending navigations...
+[1797242112.592][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=63) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.596][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=63) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.596][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.597][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=64) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242112.598][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=64) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "the-internet.herokuapp.com",
+         "gatedAPIFeatures": [  ],
+         "id": "E8350741D2D2B8C0D28533394C0C038E",
+         "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://the-internet.herokuapp.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://the-internet.herokuapp.com/"
+      }
+   }
+}
+[1797242112.599][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=65) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242112.599][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=65) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "the-internet.herokuapp.com",
+         "gatedAPIFeatures": [  ],
+         "id": "E8350741D2D2B8C0D28533394C0C038E",
+         "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://the-internet.herokuapp.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://the-internet.herokuapp.com/"
+      }
+   }
+}
+[1797242112.600][DEBUG]: DevTools WebSocket Command: Runtime.callFunctionOn (id=66) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "arguments": [  ],
+   "awaitPromise": true,
+   "functionDeclaration": "function(){ return (function() { // Copyright 2012 The Chromium Authors\n// Use of this source code is governed by a BSD-style license that can be\n// found in the LICENSE file.\n\n/**\n * Enum for WebD...",
+   "serializationOptions": {
+      "serialization": "deep"
+   },
+   "uniqueContextId": "-7198413399802260273.-8323475773360267834"
+}
+[1797242112.603][DEBUG]: DevTools WebSocket Response: Runtime.callFunctionOn (id=66) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "className": "Array",
+      "deepSerializedValue": {
+         "type": "array",
+         "value": [ {
+            "type": "string",
+            "value": "{\"status\":0,\"value\":\"The Internet\"}"
+         } ]
+      },
+      "description": "Array(1)",
+      "objectId": "-6817875149786296402.1.1",
+      "subtype": "array",
+      "type": "object"
+   }
+}
+[1797242112.603][INFO]: Waiting for pending navigations...
+[1797242112.603][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=67) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.604][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=67) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.604][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.604][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE GetTitle "The Internet"
+[1797242112.605][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND GetTitle {
+}
+[1797242112.605][INFO]: Waiting for pending navigations...
+[1797242112.605][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=68) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.605][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=68) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.605][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.605][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=69) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242112.606][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=69) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "the-internet.herokuapp.com",
+         "gatedAPIFeatures": [  ],
+         "id": "E8350741D2D2B8C0D28533394C0C038E",
+         "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://the-internet.herokuapp.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://the-internet.herokuapp.com/"
+      }
+   }
+}
+[1797242112.606][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=70) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242112.606][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=70) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "the-internet.herokuapp.com",
+         "gatedAPIFeatures": [  ],
+         "id": "E8350741D2D2B8C0D28533394C0C038E",
+         "loaderId": "CE72F45D72CC49FFB56F6A9AD8E4C236",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://the-internet.herokuapp.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://the-internet.herokuapp.com/"
+      }
+   }
+}
+[1797242112.607][DEBUG]: DevTools WebSocket Command: Runtime.callFunctionOn (id=71) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "arguments": [  ],
+   "awaitPromise": true,
+   "functionDeclaration": "function(){ return (function() { // Copyright 2012 The Chromium Authors\n// Use of this source code is governed by a BSD-style license that can be\n// found in the LICENSE file.\n\n/**\n * Enum for WebD...",
+   "serializationOptions": {
+      "serialization": "deep"
+   },
+   "uniqueContextId": "-7198413399802260273.-8323475773360267834"
+}
+[1797242112.608][DEBUG]: DevTools WebSocket Response: Runtime.callFunctionOn (id=71) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "className": "Array",
+      "deepSerializedValue": {
+         "type": "array",
+         "value": [ {
+            "type": "string",
+            "value": "{\"status\":0,\"value\":\"The Internet\"}"
+         } ]
+      },
+      "description": "Array(1)",
+      "objectId": "-6817875149786296402.1.2",
+      "subtype": "array",
+      "type": "object"
+   }
+}
+[1797242112.608][INFO]: Waiting for pending navigations...
+[1797242112.608][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=72) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.610][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=72) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.610][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.610][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE GetTitle "The Internet"
+[1797242112.612][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND Screenshot {
+}
+[1797242112.612][INFO]: Waiting for pending navigations...
+[1797242112.612][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=73) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.616][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=73) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.616][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.618][DEBUG]: DevTools WebSocket Command: Target.activateTarget (id=74) (session_id=) browser {
+   "targetId": "E8350741D2D2B8C0D28533394C0C038E"
+}
+[1797242112.620][DEBUG]: DevTools WebSocket Response: Target.activateTarget (id=74) (session_id=) browser {
+}
+[1797242112.621][DEBUG]: DevTools WebSocket Command: Page.captureScreenshot (id=75) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+}
+[1797242112.739][DEBUG]: DevTools WebSocket Response: Page.captureScreenshot (id=75) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "data": "iVBORw0KGgoAAAANSUhEUgAAB24AAAOgCAIAAAB6CMF2AAAQAElEQVR4nOzdC1xUZf7H8SdBRlHGK6OiQqijaGiYl0gpyilNjBLXLDQrzIp0Wy1cqSja2KhopbT+JplJ5QUzVywSk23cpcYkhSRFRSckEW+D1yHBIbD/meE2NxhQUMzP+8VLZ86cy3Muczh855nfc..."
+}
+[1797242112.739][INFO]: Waiting for pending navigations...
+[1797242112.739][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=76) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "expression": "1"
+}
+[1797242112.742][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=76) (session_id=33494CB909937318CEAD599C0354BD06) E8350741D2D2B8C0D28533394C0C038E {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242112.742][INFO]: Done waiting for pending navigations. Status: ok
+[1797242112.742][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE Screenshot "iVBORw0KGgoAAAANSUhEUgAAB24AAAOgCAIAAAB6CMF2AAAQAElEQVR4nOzdC1xUZf7H8SdBRlHGK6OiQqijaGiYl0gpyilNjBLXLDQrzIp0Wy1cqSja2KhopbT+JplJ5QUzVywSk23cpcYkhSRFRSckEW+D1yHBIbD/meE2NxhQUMzP+8VLZ86cy3Muczh855nfc..."
+[1797242112.776][INFO]: [719c08db98751afb9637593385e71c4c] COMMAND Quit {
+}
+[1797242112.889][INFO]: [719c08db98751afb9637593385e71c4c] RESPONSE Quit
+[1797242112.891][DEBUG]: Log type 'driver' lost 0 entries on destruction
+[1797242112.891][DEBUG]: Log type 'browser' lost 1 entries on destruction
+Starting ChromeDriver 159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443}) on port 60562
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 60562.
+[1797242115.738][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] COMMAND InitSession {
+   "capabilities": {
+      "alwaysMatch": {
+         "browserName": "chrome",
+         "browserVersion": null,
+         "goog:chromeOptions": {
+            "args": [ "--headless=new", "--window-size=1920,1080" ],
+            "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "pageLoadStrategy": "normal"
+      },
+      "firstMatch": [ {
+      } ]
+   }
+}
+[1797242115.739][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1797242115.742][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1797242115.743][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1797242115.743][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1797242115.744][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging=stderr --headless=new --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\umarf\AppData\Local\Temp\scoped_dir2748_2078835916" --window-size=1920,1080 data:,
+[17744:19584:1214/152516.408:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+
+DevTools listening on ws://127.0.0.1:60565/devtools/browser/034a15a0-6c43-492f-bcb1-fe01b0f23428
+[1797242116.587][DEBUG]: DevTools HTTP Request: http://localhost:60565/json/version
+[1797242116.684][DEBUG]: DevTools HTTP Response: {
+   "Browser": "Chrome/159.0.8154.58",
+   "File-Path-Style": "windows",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "V8-Version": "15.9.128.52",
+   "WebKit-Version": "537.36 (@dddaafb376caed960222ec039fe068737c3bb2db)",
+   "webSocketDebuggerUrl": "ws://localhost:60565/devtools/browser/034a15a0-6c43-492f-bcb1-fe01b0f23428"
+}
+
+[1797242116.684][DEBUG]: DevTools HTTP Request: http://localhost:60565/json/list
+[1797242116.714][DEBUG]: DevTools HTTP Response: [ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:60565/devtools/page/7850CF6018238073B914E49C07F24FA1",
+   "id": "7850CF6018238073B914E49C07F24FA1",
+   "title": "",
+   "type": "page",
+   "url": "data:,",
+   "webSocketDebuggerUrl": "ws://localhost:60565/devtools/page/7850CF6018238073B914E49C07F24FA1"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:60565/devtools/page/43A7F2017187FD8DBC3660387D895B1A",
+   "id": "43A7F2017187FD8DBC3660387D895B1A",
+   "title": "",
+   "type": "browser_ui",
+   "url": "chrome://omnibox-popup.top-chrome/",
+   "webSocketDebuggerUrl": "ws://localhost:60565/devtools/page/43A7F2017187FD8DBC3660387D895B1A"
+} ]
+
+[1797242116.723][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1797242116.741][DEBUG]: DevTools WebSocket Command: Target.getTargets (id=1) (session_id=) browser {
+   "filter": [ {
+      "exclude": true,
+      "type": "browser"
+   }, {
+      "exclude": true,
+      "type": "page"
+   }, {
+      "exclude": false
+   } ]
+}
+[1797242116.746][DEBUG]: DevTools WebSocket Response: Target.getTargets (id=1) (session_id=) browser {
+   "targetInfos": [ {
+      "attached": false,
+      "browserContextId": "20C5FA0DD43984A3AC7713DDB17C67EC",
+      "canAccessOpener": false,
+      "targetId": "43A7F2017187FD8DBC3660387D895B1A",
+      "title": "",
+      "type": "browser_ui",
+      "url": "chrome://omnibox-popup.top-chrome/"
+   }, {
+      "attached": false,
+      "browserContextId": "20C5FA0DD43984A3AC7713DDB17C67EC",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "F3104351CB948861EA7A98B3E3F7B08C",
+      "title": "",
+      "type": "tab",
+      "url": "data:,"
+   } ]
+}
+[1797242116.746][DEBUG]: DevTools WebSocket Command: Target.attachToTarget (id=2) (session_id=) browser {
+   "flatten": true,
+   "targetId": "F3104351CB948861EA7A98B3E3F7B08C"
+}
+[1797242116.761][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=) browser {
+   "sessionId": "15F9F412685DF04FDE8A467719751B4E",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "20C5FA0DD43984A3AC7713DDB17C67EC",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "F3104351CB948861EA7A98B3E3F7B08C",
+      "title": "",
+      "type": "tab",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242116.761][DEBUG]: DevTools WebSocket Response: Target.attachToTarget (id=2) (session_id=) browser {
+   "sessionId": "15F9F412685DF04FDE8A467719751B4E"
+}
+[1797242116.761][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=3) (session_id=15F9F412685DF04FDE8A467719751B4E) F3104351CB948861EA7A98B3E3F7B08C {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242116.774][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=15F9F412685DF04FDE8A467719751B4E) F3104351CB948861EA7A98B3E3F7B08C {
+   "sessionId": "FF09E7D0F34ACFA6A9FD6B4B9335ED9E",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "20C5FA0DD43984A3AC7713DDB17C67EC",
+      "canAccessOpener": false,
+      "targetId": "7850CF6018238073B914E49C07F24FA1",
+      "title": "",
+      "type": "page",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242116.774][DEBUG]: DevTools WebSocket Command: Page.enable (id=4) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.774][DEBUG]: DevTools WebSocket Command: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "source": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242116.775][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=6) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242116.775][DEBUG]: DevTools WebSocket Command: Log.enable (id=7) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.775][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=8) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242116.775][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=3) (session_id=15F9F412685DF04FDE8A467719751B4E) F3104351CB948861EA7A98B3E3F7B08C {
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameId": "7850CF6018238073B914E49C07F24FA1"
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Response: Page.enable (id=4) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Response: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "identifier": "1"
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=6) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "type": "undefined"
+   }
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Response: Log.enable (id=7) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=8) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.821][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=9) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.831][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "context": {
+      "auxData": {
+         "frameId": "7850CF6018238073B914E49C07F24FA1",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "://",
+      "uniqueId": "-2508477482644683363.6722479369575302619"
+   }
+}
+[1797242116.831][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=9) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.831][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=10) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.846][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=10) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242116.846][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "159.0.8154.58",
+      "chrome": {
+         "chromedriverVersion": "159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443})",
+         "userDataDir": "C:\\Users\\umarf\\AppData\\Local\\Temp\\scoped_dir2748_2078835916"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:60565"
+      },
+      "goog:processID": 17744,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "webauthn:extension:cmtgKey": true,
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "~~~": "..."
+   },
+   "sessionId": "d4daacb89db1d59b7e858dfdbb72dd8f"
+}
+[1797242116.848][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] COMMAND Navigate {
+   "url": "https://books.toscrape.com/"
+}
+[1797242116.848][INFO]: Waiting for pending navigations...
+[1797242116.848][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=11) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242116.858][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=11) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242116.858][INFO]: Done waiting for pending navigations. Status: ok
+[1797242116.858][DEBUG]: DevTools WebSocket Command: Page.navigate (id=12) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "url": "https://books.toscrape.com/"
+}
+[1797242116.881][DEBUG]: DevTools WebSocket Event: Page.frameStartedNavigating (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameId": "7850CF6018238073B914E49C07F24FA1",
+   "loaderId": "11BCEB12A462392C0ECFFAC832465061",
+   "navigationType": "differentDocument",
+   "url": "https://books.toscrape.com/"
+}
+[1797242116.881][DEBUG]: DevTools WebSocket Event: Page.frameStartedLoading (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameId": "7850CF6018238073B914E49C07F24FA1"
+}
+[1797242117.670][DEBUG]: DevTools WebSocket Response: Page.navigate (id=12) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameId": "7850CF6018238073B914E49C07F24FA1",
+   "isDownload": false,
+   "loaderId": "11BCEB12A462392C0ECFFAC832465061"
+}
+[1797242117.670][INFO]: Waiting for pending navigations...
+[1797242117.670][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=13) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242117.682][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242117.682][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242117.682][DEBUG]: DevTools WebSocket Event: Page.frameNavigated (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frame": {
+      "adFrameStatus": {
+         "adFrameType": "none"
+      },
+      "crossOriginIsolatedContextType": "NotIsolated",
+      "domainAndRegistry": "toscrape.com",
+      "gatedAPIFeatures": [  ],
+      "id": "7850CF6018238073B914E49C07F24FA1",
+      "loaderId": "11BCEB12A462392C0ECFFAC832465061",
+      "mimeType": "text/html",
+      "secureContextType": "Secure",
+      "securityOrigin": "https://books.toscrape.com",
+      "securityOriginDetails": {
+         "isLocalhost": false
+      },
+      "url": "https://books.toscrape.com/"
+   },
+   "type": "Navigation"
+}
+[1797242117.693][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "context": {
+      "auxData": {
+         "frameId": "7850CF6018238073B914E49C07F24FA1",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "https://books.toscrape.com",
+      "uniqueId": "-1340029985204854433.-5033626143752642486"
+   }
+}
+[1797242117.694][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=13) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[17744:19584:1214/152517.913:INFO:CONSOLE:0] "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has been blocked; the content must be served over HTTPS.", source: https://books.toscrape.com/ (0)
+[1797242117.917][DEBUG]: DevTools WebSocket Event: Log.entryAdded (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "entry": {
+      "level": "error",
+      "source": "security",
+      "text": "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has ...",
+      "timestamp": 1.797242117913957e+12,
+      "url": "https://books.toscrape.com/"
+   }
+}
+[1797242117.917][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=14) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242117.917][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=14) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242118.425][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=15) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242118.429][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=15) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242118.783][DEBUG]: DevTools WebSocket Event: Page.domContentEventFired (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "timestamp": 361983.176737
+}
+[1797242118.783][DEBUG]: DevTools WebSocket Event: Page.loadEventFired (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "timestamp": 361983.178284
+}
+[1797242118.783][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=16) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "-1340029985204854433.-5033626143752642486"
+}
+[1797242118.784][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameId": "7850CF6018238073B914E49C07F24FA1"
+}
+[1797242118.789][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=16) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797242118.789][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=17) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242118.794][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=17) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242118.794][INFO]: Done waiting for pending navigations. Status: ok
+[1797242118.794][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] RESPONSE Navigate
+[1797242118.797][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] COMMAND GetTitle {
+}
+[1797242118.797][INFO]: Waiting for pending navigations...
+[1797242118.797][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=18) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242118.799][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=18) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242118.799][INFO]: Done waiting for pending navigations. Status: ok
+[1797242118.799][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=19) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242118.799][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=19) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "7850CF6018238073B914E49C07F24FA1",
+         "loaderId": "11BCEB12A462392C0ECFFAC832465061",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797242118.799][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=20) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+}
+[1797242118.800][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=20) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "7850CF6018238073B914E49C07F24FA1",
+         "loaderId": "11BCEB12A462392C0ECFFAC832465061",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797242118.800][DEBUG]: DevTools WebSocket Command: Runtime.callFunctionOn (id=21) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "arguments": [  ],
+   "awaitPromise": true,
+   "functionDeclaration": "function(){ return (function() { // Copyright 2012 The Chromium Authors\n// Use of this source code is governed by a BSD-style license that can be\n// found in the LICENSE file.\n\n/**\n * Enum for WebD...",
+   "serializationOptions": {
+      "serialization": "deep"
+   },
+   "uniqueContextId": "-1340029985204854433.-5033626143752642486"
+}
+[1797242118.803][DEBUG]: DevTools WebSocket Response: Runtime.callFunctionOn (id=21) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "className": "Array",
+      "deepSerializedValue": {
+         "type": "array",
+         "value": [ {
+            "type": "string",
+            "value": "{\"status\":0,\"value\":\"All products | Books to Scrape - Sandbox\"}"
+         } ]
+      },
+      "description": "Array(1)",
+      "objectId": "4742355241810319506.1.1",
+      "subtype": "array",
+      "type": "object"
+   }
+}
+[1797242118.803][INFO]: Waiting for pending navigations...
+[1797242118.804][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=22) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "expression": "1"
+}
+[1797242118.807][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=22) (session_id=FF09E7D0F34ACFA6A9FD6B4B9335ED9E) 7850CF6018238073B914E49C07F24FA1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242118.807][INFO]: Done waiting for pending navigations. Status: ok
+[1797242118.808][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] RESPONSE GetTitle "All products | Books to Scrape - Sandbox"
+[1797242118.813][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] COMMAND Quit {
+}
+[1797242118.975][INFO]: [d4daacb89db1d59b7e858dfdbb72dd8f] RESPONSE Quit
+[1797242118.975][DEBUG]: Log type 'driver' lost 0 entries on destruction
+[1797242118.975][DEBUG]: Log type 'browser' lost 1 entries on destruction
+Starting ChromeDriver 159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443}) on port 53022
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 53022.
+[1797242121.265][INFO]: [95870d84fb88d4d33e981bae0097e9ae] COMMAND InitSession {
+   "capabilities": {
+      "alwaysMatch": {
+         "browserName": "chrome",
+         "browserVersion": null,
+         "goog:chromeOptions": {
+            "args": [ "--headless=new", "--window-size=1920,1080" ],
+            "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "pageLoadStrategy": "eager"
+      },
+      "firstMatch": [ {
+      } ]
+   }
+}
+[1797242121.266][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1797242121.267][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1797242121.272][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1797242121.272][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1797242121.273][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging=stderr --headless=new --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\umarf\AppData\Local\Temp\scoped_dir23728_713535555" --window-size=1920,1080 data:,
+[1372:16840:1214/152521.485:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+
+DevTools listening on ws://127.0.0.1:53025/devtools/browser/a3789f03-e851-471b-b5e0-e30dee94877a
+[1797242121.686][DEBUG]: DevTools HTTP Request: http://localhost:53025/json/version
+[1797242121.774][DEBUG]: DevTools HTTP Response: {
+   "Browser": "Chrome/159.0.8154.58",
+   "File-Path-Style": "windows",
+   "Protocol-Version": "1.3",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "V8-Version": "15.9.128.52",
+   "WebKit-Version": "537.36 (@dddaafb376caed960222ec039fe068737c3bb2db)",
+   "webSocketDebuggerUrl": "ws://localhost:53025/devtools/browser/a3789f03-e851-471b-b5e0-e30dee94877a"
+}
+
+[1797242121.774][DEBUG]: DevTools HTTP Request: http://localhost:53025/json/list
+[1797242121.828][DEBUG]: DevTools HTTP Response: [ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:53025/devtools/page/EAFA442B8E07E7CF51C700F8C6E11EB1",
+   "id": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+   "title": "",
+   "type": "page",
+   "url": "data:,",
+   "webSocketDebuggerUrl": "ws://localhost:53025/devtools/page/EAFA442B8E07E7CF51C700F8C6E11EB1"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@dddaafb376caed960222ec039fe068737c3bb2db/inspector.html?ws=localhost:53025/devtools/page/1EE954A7EBE3FAC3439A4A92AC1C71AA",
+   "id": "1EE954A7EBE3FAC3439A4A92AC1C71AA",
+   "title": "",
+   "type": "browser_ui",
+   "url": "chrome://omnibox-popup.top-chrome/",
+   "webSocketDebuggerUrl": "ws://localhost:53025/devtools/page/1EE954A7EBE3FAC3439A4A92AC1C71AA"
+} ]
+
+[1797242121.856][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1797242121.873][DEBUG]: DevTools WebSocket Command: Target.getTargets (id=1) (session_id=) browser {
+   "filter": [ {
+      "exclude": true,
+      "type": "browser"
+   }, {
+      "exclude": true,
+      "type": "page"
+   }, {
+      "exclude": false
+   } ]
+}
+[1797242121.894][DEBUG]: DevTools WebSocket Response: Target.getTargets (id=1) (session_id=) browser {
+   "targetInfos": [ {
+      "attached": false,
+      "browserContextId": "537407EFA9AD80812DC01F8D9B0A0A78",
+      "canAccessOpener": false,
+      "targetId": "1EE954A7EBE3FAC3439A4A92AC1C71AA",
+      "title": "",
+      "type": "browser_ui",
+      "url": "chrome://omnibox-popup.top-chrome/"
+   }, {
+      "attached": false,
+      "browserContextId": "537407EFA9AD80812DC01F8D9B0A0A78",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "73D4C1DB67EBBD8C0E6E7F63AEFD5493",
+      "title": "data:,",
+      "type": "tab",
+      "url": "data:,"
+   } ]
+}
+[1797242121.894][DEBUG]: DevTools WebSocket Command: Target.attachToTarget (id=2) (session_id=) browser {
+   "flatten": true,
+   "targetId": "73D4C1DB67EBBD8C0E6E7F63AEFD5493"
+}
+[1797242121.895][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=) browser {
+   "sessionId": "B259B5C2D2EC4B7770801A1ECC0E6DFF",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "537407EFA9AD80812DC01F8D9B0A0A78",
+      "canAccessOpener": false,
+      "embedderData": {
+         "tabActive": true,
+         "tabPinned": false,
+         "tabStripIndex": 0
+      },
+      "targetId": "73D4C1DB67EBBD8C0E6E7F63AEFD5493",
+      "title": "data:,",
+      "type": "tab",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242121.895][DEBUG]: DevTools WebSocket Response: Target.attachToTarget (id=2) (session_id=) browser {
+   "sessionId": "B259B5C2D2EC4B7770801A1ECC0E6DFF"
+}
+[1797242121.895][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=3) (session_id=B259B5C2D2EC4B7770801A1ECC0E6DFF) 73D4C1DB67EBBD8C0E6E7F63AEFD5493 {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242121.902][DEBUG]: DevTools WebSocket Event: Target.attachedToTarget (session_id=B259B5C2D2EC4B7770801A1ECC0E6DFF) 73D4C1DB67EBBD8C0E6E7F63AEFD5493 {
+   "sessionId": "6ED54CCFD47C3813BF63A74E95FCB6E8",
+   "targetInfo": {
+      "attached": true,
+      "browserContextId": "537407EFA9AD80812DC01F8D9B0A0A78",
+      "canAccessOpener": false,
+      "targetId": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+      "title": "data:,",
+      "type": "page",
+      "url": "data:,"
+   },
+   "waitingForDebugger": false
+}
+[1797242121.903][DEBUG]: DevTools WebSocket Command: Page.enable (id=4) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.903][DEBUG]: DevTools WebSocket Command: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "source": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242121.904][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=6) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "(function () {window.cdc_adoQpoasnfa76pfcZLmcfl_Array = window.Array;window.cdc_adoQpoasnfa76pfcZLmcfl_Object = window.Object;window.cdc_adoQpoasnfa76pfcZLmcfl_Promise = window.Promise;window.cdc_a..."
+}
+[1797242121.904][DEBUG]: DevTools WebSocket Command: Log.enable (id=7) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.904][DEBUG]: DevTools WebSocket Command: Target.setAutoAttach (id=8) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "autoAttach": true,
+   "flatten": true,
+   "waitForDebuggerOnStart": false
+}
+[1797242121.904][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=3) (session_id=B259B5C2D2EC4B7770801A1ECC0E6DFF) 73D4C1DB67EBBD8C0E6E7F63AEFD5493 {
+}
+[1797242121.952][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1"
+}
+[1797242121.952][DEBUG]: DevTools WebSocket Response: Page.enable (id=4) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.952][DEBUG]: DevTools WebSocket Response: Page.addScriptToEvaluateOnNewDocument (id=5) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "identifier": "1"
+}
+[1797242121.953][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=6) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "type": "undefined"
+   }
+}
+[1797242121.953][DEBUG]: DevTools WebSocket Response: Log.enable (id=7) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.953][DEBUG]: DevTools WebSocket Response: Target.setAutoAttach (id=8) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.953][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=9) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.965][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "context": {
+      "auxData": {
+         "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "://",
+      "uniqueId": "2671958517538438180.3550073977429514412"
+   }
+}
+[1797242121.965][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=9) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.965][DEBUG]: DevTools WebSocket Command: Runtime.enable (id=10) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.975][DEBUG]: DevTools WebSocket Response: Runtime.enable (id=10) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242121.975][INFO]: [95870d84fb88d4d33e981bae0097e9ae] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "159.0.8154.58",
+      "chrome": {
+         "chromedriverVersion": "159.0.8154.59 (feb46ee808abee961e9321277b70b55697d3f8ad-refs/branch-heads/8154@{#2443})",
+         "userDataDir": "C:\\Users\\umarf\\AppData\\Local\\Temp\\scoped_dir23728_713535555"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:53025"
+      },
+      "goog:processID": 1372,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "eager",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "webauthn:extension:cmtgKey": true,
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "~~~": "..."
+   },
+   "sessionId": "95870d84fb88d4d33e981bae0097e9ae"
+}
+[1797242121.978][INFO]: [95870d84fb88d4d33e981bae0097e9ae] COMMAND Navigate {
+   "url": "https://books.toscrape.com/"
+}
+[1797242121.978][INFO]: Waiting for pending navigations...
+[1797242121.978][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=11) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242121.982][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=11) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242121.982][INFO]: Done waiting for pending navigations. Status: ok
+[1797242121.982][DEBUG]: DevTools WebSocket Command: Page.navigate (id=12) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "url": "https://books.toscrape.com/"
+}
+[1797242122.016][DEBUG]: DevTools WebSocket Event: Page.frameStartedNavigating (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+   "loaderId": "30AEBEC7C46040D7E22179F636BE55C2",
+   "navigationType": "differentDocument",
+   "url": "https://books.toscrape.com/"
+}
+[1797242122.016][DEBUG]: DevTools WebSocket Event: Page.frameStartedLoading (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1"
+}
+[1797242122.767][DEBUG]: DevTools WebSocket Response: Page.navigate (id=12) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+   "isDownload": false,
+   "loaderId": "30AEBEC7C46040D7E22179F636BE55C2"
+}
+[1797242122.767][INFO]: Waiting for pending navigations...
+[1797242122.768][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=13) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242122.777][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242122.777][DEBUG]: DevTools WebSocket Event: Runtime.executionContextsCleared (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242122.778][DEBUG]: DevTools WebSocket Event: Page.frameNavigated (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frame": {
+      "adFrameStatus": {
+         "adFrameType": "none"
+      },
+      "crossOriginIsolatedContextType": "NotIsolated",
+      "domainAndRegistry": "toscrape.com",
+      "gatedAPIFeatures": [  ],
+      "id": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+      "loaderId": "30AEBEC7C46040D7E22179F636BE55C2",
+      "mimeType": "text/html",
+      "secureContextType": "Secure",
+      "securityOrigin": "https://books.toscrape.com",
+      "securityOriginDetails": {
+         "isLocalhost": false
+      },
+      "url": "https://books.toscrape.com/"
+   },
+   "type": "Navigation"
+}
+[1797242122.789][DEBUG]: DevTools WebSocket Event: Runtime.executionContextCreated (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "context": {
+      "auxData": {
+         "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+         "isDefault": true,
+         "type": "default"
+      },
+      "id": 1,
+      "name": "",
+      "origin": "https://books.toscrape.com",
+      "uniqueId": "-3455782040684148863.-2339835683038821885"
+   }
+}
+[1797242122.796][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=13) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1372:16840:1214/152523.004:INFO:CONSOLE:0] "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has been blocked; the content must be served over HTTPS.", source: https://books.toscrape.com/ (0)
+[1797242123.008][DEBUG]: DevTools WebSocket Event: Log.entryAdded (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "entry": {
+      "level": "error",
+      "source": "security",
+      "text": "Mixed Content: The page at 'https://books.toscrape.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js'. This request has ...",
+      "timestamp": 1.797242123003308e+12,
+      "url": "https://books.toscrape.com/"
+   }
+}
+[1797242123.008][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=14) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242123.009][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=14) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242123.517][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=15) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242123.518][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=15) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242124.029][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=16) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242124.031][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=16) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242124.532][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=17) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242124.536][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=17) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242125.037][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=18) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242125.038][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=18) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242125.552][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=19) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242125.553][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=19) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242126.050][DEBUG]: DevTools WebSocket Event: Page.domContentEventFired (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "timestamp": 361990.442181
+}
+[1797242126.050][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=20) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "-3455782040684148863.-2339835683038821885"
+}
+[1797242126.051][DEBUG]: DevTools WebSocket Event: Page.loadEventFired (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "timestamp": 361990.443402
+}
+[1797242126.051][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=21) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "awaitPromise": false,
+   "expression": "document.readyState",
+   "returnByValue": true,
+   "uniqueContextId": "-3455782040684148863.-2339835683038821885"
+}
+[1797242126.052][DEBUG]: DevTools WebSocket Event: Page.frameStoppedLoading (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameId": "EAFA442B8E07E7CF51C700F8C6E11EB1"
+}
+[1797242126.052][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=20) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797242126.053][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=21) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "type": "string",
+      "value": "complete"
+   }
+}
+[1797242126.053][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=22) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242126.054][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=22) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242126.054][INFO]: Done waiting for pending navigations. Status: ok
+[1797242126.054][INFO]: [95870d84fb88d4d33e981bae0097e9ae] RESPONSE Navigate
+[1797242126.055][INFO]: [95870d84fb88d4d33e981bae0097e9ae] COMMAND GetTitle {
+}
+[1797242126.055][INFO]: Waiting for pending navigations...
+[1797242126.055][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=23) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242126.056][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=23) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242126.056][INFO]: Done waiting for pending navigations. Status: ok
+[1797242126.056][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=24) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242126.056][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=24) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+         "loaderId": "30AEBEC7C46040D7E22179F636BE55C2",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797242126.056][DEBUG]: DevTools WebSocket Command: Page.getFrameTree (id=25) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+}
+[1797242126.057][DEBUG]: DevTools WebSocket Response: Page.getFrameTree (id=25) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "frameTree": {
+      "frame": {
+         "adFrameStatus": {
+            "adFrameType": "none"
+         },
+         "crossOriginIsolatedContextType": "NotIsolated",
+         "domainAndRegistry": "toscrape.com",
+         "gatedAPIFeatures": [  ],
+         "id": "EAFA442B8E07E7CF51C700F8C6E11EB1",
+         "loaderId": "30AEBEC7C46040D7E22179F636BE55C2",
+         "mimeType": "text/html",
+         "secureContextType": "Secure",
+         "securityOrigin": "https://books.toscrape.com",
+         "securityOriginDetails": {
+            "isLocalhost": false
+         },
+         "url": "https://books.toscrape.com/"
+      }
+   }
+}
+[1797242126.057][DEBUG]: DevTools WebSocket Command: Runtime.callFunctionOn (id=26) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "arguments": [  ],
+   "awaitPromise": true,
+   "functionDeclaration": "function(){ return (function() { // Copyright 2012 The Chromium Authors\n// Use of this source code is governed by a BSD-style license that can be\n// found in the LICENSE file.\n\n/**\n * Enum for WebD...",
+   "serializationOptions": {
+      "serialization": "deep"
+   },
+   "uniqueContextId": "-3455782040684148863.-2339835683038821885"
+}
+[1797242126.059][DEBUG]: DevTools WebSocket Response: Runtime.callFunctionOn (id=26) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "className": "Array",
+      "deepSerializedValue": {
+         "type": "array",
+         "value": [ {
+            "type": "string",
+            "value": "{\"status\":0,\"value\":\"All products | Books to Scrape - Sandbox\"}"
+         } ]
+      },
+      "description": "Array(1)",
+      "objectId": "2018777381042942239.1.1",
+      "subtype": "array",
+      "type": "object"
+   }
+}
+[1797242126.059][INFO]: Waiting for pending navigations...
+[1797242126.059][DEBUG]: DevTools WebSocket Command: Runtime.evaluate (id=27) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "expression": "1"
+}
+[1797242126.060][DEBUG]: DevTools WebSocket Response: Runtime.evaluate (id=27) (session_id=6ED54CCFD47C3813BF63A74E95FCB6E8) EAFA442B8E07E7CF51C700F8C6E11EB1 {
+   "result": {
+      "description": "1",
+      "type": "number",
+      "value": 1
+   }
+}
+[1797242126.060][INFO]: Done waiting for pending navigations. Status: ok
+[1797242126.060][INFO]: [95870d84fb88d4d33e981bae0097e9ae] RESPONSE GetTitle "All products | Books to Scrape - Sandbox"
+[1797242126.061][INFO]: [95870d84fb88d4d33e981bae0097e9ae] COMMAND Quit {
+}
+[1797242126.199][INFO]: [95870d84fb88d4d33e981bae0097e9ae] RESPONSE Quit
+[1797242126.199][DEBUG]: Log type 'driver' lost 0 entries on destruction
+[1797242126.199][DEBUG]: Log type 'browser' lost 1 entries on destruction

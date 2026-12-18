@@ -1,0 +1,7 @@
+
+{
+    "browsers": [
+        "chrome"
+    ],
+    "headless": true
+}
